@@ -3,6 +3,7 @@
  * @description Tags anime episodes with Canon, Mixed, Filler, Recap, and Story Arc badges using AnimeFillerList, Jikan (MAL), and arc guides, with quick filter chips and settings toggles.
  * @version 1.1.0
  * @author REVENGE977
+ * @updateUrl https://raw.githubusercontent.com/REVENGE977/Stremio-anime-filler-and-arcs/refs/heads/main/anime-filler-and-arcs.plugin.js
  */
 (function () {
     'use strict';
